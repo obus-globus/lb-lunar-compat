@@ -1,14 +1,14 @@
 {
   "liquidbounce": {
-    "branch": "nextgen",
-    "commit": "f2e592106",
-    "version": "0.41.1"
+    "branch": "main",
+    "commit": "df89903ba",
+    "version": "0.43.1"
   },
   "lunar": {
     "mc_version": "26.3",
     "branch": "master",
     "okhttp": "3.14.9"
   },
-  "verified_on": "2026-10-23",
-  "note": "checked statically against a LiquidBounce built from nextgen, and booted headless on Lunar with the mod; the redirected reads were resolved against Lunar okhttp rather than executed"
+  "verified_on": "2026-12-17",
+  "note": "checked statically against a LiquidBounce built from main, and booted headless on Lunar with the mod; the redirected reads were resolved against Lunar okhttp rather than executed"
 }

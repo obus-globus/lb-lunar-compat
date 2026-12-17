@@ -97,7 +97,7 @@ exercised on, and the build stamps them into the jar manifest, so a downloaded j
 question on its own:
 
 ```
-Tested-LiquidBounce: 0.41.1 (nextgen f2e592106)
+Tested-LiquidBounce: 0.43.1 (main df89903ba)
 Tested-Lunar: MC 26.3 master, okhttp 3.14.9
 ```
 
