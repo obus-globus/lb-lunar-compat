@@ -101,7 +101,7 @@ Tested-LiquidBounce: 0.43.1 (main df89903ba)
 Tested-Lunar: MC 26.3 master, okhttp 3.14.9
 ```
 
-Tagging a commit `v0.3.0` builds it, checks the tag against the version in the jar, and
+Tagging a commit `v0.4.0` builds it, checks the tag against the version in the jar, and
 publishes the jar with those lines in the release notes.
 
 ## Scope
