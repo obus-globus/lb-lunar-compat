@@ -16,8 +16,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
  */
 @Pseudo
 @Mixin(targets = {
-        "net.ccbluex.liquidbounce.api.thirdparty.translator.providers.GoogleTranslateApiKt",
-        "net.ccbluex.liquidbounce.features.misc.proxy.ProxyDns",
+        "net.ccbluex.liquidbounce.features.account.CookieAuthKt",
+        "net.ccbluex.liquidbounce.features.account.CookieMsaAuthService",
     }, remap = false)
 public abstract class MixinCompanionHttpUrl {
 

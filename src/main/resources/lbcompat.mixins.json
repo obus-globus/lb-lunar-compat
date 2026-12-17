@@ -4,9 +4,8 @@
   "compatibilityLevel": "JAVA_21",
   "client": [
     "MixinCompanionHttpUrl",
-    "MixinCompanionMediaType",
     "MixinCompanionMultipartBodyPart",
-    "MixinCompanionRequestBody",
+    "MixinBufferConverterFactory",
     "MixinItemChamsInitOrder",
     "MixinKotlinDefaults",
     "MixinProxyDefaults",

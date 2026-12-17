@@ -12,13 +12,14 @@ import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
 
 /**
- * Serves the default argument bridges the proxy support calls, which only okhttp's kotlin
- * releases declare. Each forwards to the overload taking every argument, which 3.x has too.
+ * Serves the default argument bridges the proxy support and the cookie login call, which only
+ * okhttp's kotlin releases declare. Each forwards to the overload taking every argument, which 3.x has too.
  */
 @Pseudo
 @Mixin(targets = {
         "net.ccbluex.liquidbounce.features.misc.proxy.Proxy",
         "net.ccbluex.liquidbounce.features.misc.proxy.OkHttpUrlConnection",
+        "net.ccbluex.liquidbounce.features.account.CookieAuthKt",
     }, remap = false)
 public abstract class MixinProxyDefaults {
 
@@ -36,7 +37,7 @@ public abstract class MixinProxyDefaults {
                 (mask & 4) != 0 ? StandardCharsets.ISO_8859_1 : charset);
     }
 
-    /** A header read through the proxied connection. The fallback value defaults to null. */
+    /** A header read off a response. The fallback value defaults to null. */
     @Redirect(
         method = "*",
         at = @At(value = "INVOKE",

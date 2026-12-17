@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
  * needs a single import: their simple names all collide otherwise.
  */
 @Pseudo
-@Mixin(targets = "net.ccbluex.liquidbounce.features.module.modules.render.ModuleSkinChanger$Mode$File", remap = false)
+@Mixin(targets = "net.ccbluex.liquidbounce.features.module.modules.render.ModuleSkinChanger$SkinProvider$LocalFile", remap = false)
 public abstract class MixinCompanionMultipartBodyPart {
 
     @Redirect(

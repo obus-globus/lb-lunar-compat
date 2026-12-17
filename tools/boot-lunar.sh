@@ -189,7 +189,9 @@ if [ "$lb_launched" -eq 0 ] || [ "$mixin_fail" -gt 0 ] || [ "$lb_fatal" -gt 0 ] 
 fi
 # LiquidBounce launches from a mixin inside Minecraft's constructor, so it starting does not
 # mean the game booted. A run that died there never reached the code any of this is about.
-if grep -qaE 'Failed to boot Minecraft|UnsatisfiedLinkError' "$LOG"; then
+# The narrator's flite is left out: the runner has no libflite, and Minecraft catches that one
+# ("Error while loading the narrator") and boots on without speech.
+if grep -aE 'Failed to boot Minecraft|UnsatisfiedLinkError' "$LOG" | grep -qav 'flite'; then
     echo "[runtime] INFRA: Minecraft did not boot in this environment."
     exit 3
 fi
