@@ -3,7 +3,7 @@
 # outside covered-members.txt means LiquidBounce started calling something new and this mod needs
 # a matching redirect.
 #
-# Nothing is pinned by hand: LiquidBounce is built from nextgen and the okhttp comes from whatever
+# Nothing is pinned by hand: LiquidBounce is built from main and the okhttp comes from whatever
 # Lunar serves today, so a Lunar update or a LiquidBounce change shows up on the next run.
 name: okhttp compatibility
 
@@ -11,10 +11,10 @@ on:
   workflow_dispatch:
     inputs:
       mc_version:
-        description: 'Minecraft version (default: the one LiquidBounce nextgen targets)'
+        description: 'Minecraft version (default: the one LiquidBounce main targets)'
         required: false
   schedule:
-    - cron: '0 7 * * *'
+    - cron: '0 7 * * 1'
 
 permissions:
   contents: read
@@ -47,7 +47,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           repository: CCBlueX/LiquidBounce
-          ref: nextgen
+          ref: main
           path: liquidbounce
           submodules: recursive
 

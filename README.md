@@ -63,7 +63,7 @@ The jar lands in `build/libs/`.
 ## Keeping up with LiquidBounce
 
 `covered-members.txt` lists the okhttp and okio members LiquidBounce binds that Lunar's release
-does not declare, and that this mod handles. A daily action builds LiquidBounce from nextgen,
+does not declare, and that this mod handles. A weekly action builds LiquidBounce from main,
 fetches the okhttp Lunar serves that day for the Minecraft version LiquidBounce targets (read
 from its `gradle/libs.versions.toml`, so a version bump is followed without an edit), resolves every member the client and its bundled
 libraries reference, and fails if one turns up outside that list, which means LiquidBounce
@@ -106,6 +106,6 @@ publishes the jar with those lines in the release notes.
 
 ## Scope
 
-Written against LiquidBounce nextgen and Lunar's build for the Minecraft version it targets. It covers the okhttp calls
+Written against LiquidBounce main and Lunar's build for the Minecraft version it targets. It covers the okhttp calls
 LiquidBounce makes today; a call it does not know about would still fail, and the class names
 it targets are LiquidBounce's own, so a rename upstream needs a matching change here.
